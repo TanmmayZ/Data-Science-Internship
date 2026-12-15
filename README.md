@@ -38,10 +38,21 @@ Data_Analytics_Assignment/
 │   │   ├── Task_1_Analysis.ipynb
 │   │   ├── Task_1_Report.pdf
 │   │   ├── Task_1_Output.xlsx
-│   │   ├── Charts/
+│   │   ├── Task 1 Charts/
+│   │   │   ├── Task 1 Charts/
+│   │   │   │   ├──chart_1_booking_delivery_pct.png
+│   │   │   │   ├──chart_2_avg_rating_by_booking.png
+│   │   │   │   └──chart_3_delivery_by_price_range.
+│   │   │   
 │   │   └── README.md
 │   │
 │   ├── Task_2/
+│   │   ├── Task_2_Analysis.ipynb
+│   │   ├── Task_2_Report.pdf
+│   │   ├── Task_2_Output.xlsx
+│   │   ├── Task 2 Charts/
+│   │   └── README.md
+│   │
 │   └── Task_3/
 │
 ├── Level_3/
