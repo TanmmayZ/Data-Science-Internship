@@ -39,10 +39,9 @@ Data_Analytics_Assignment/
 │   │   ├── Task_1_Report.pdf
 │   │   ├── Task_1_Output.xlsx
 │   │   ├── Task 1 Charts/
-│   │   │   ├── Task 1 Charts/
-│   │   │   │   ├──chart_1_booking_delivery_pct.png
-│   │   │   │   ├──chart_2_avg_rating_by_booking.png
-│   │   │   │   └──chart_3_delivery_by_price_range.
+│   │   │   ├──chart_1_booking_delivery_pct.png
+│   │   │   ├──chart_2_avg_rating_by_booking.png
+│   │   │   └──chart_3_delivery_by_price_range.png
 │   │   │   
 │   │   └── README.md
 │   │
@@ -51,18 +50,58 @@ Data_Analytics_Assignment/
 │   │   ├── Task_2_Report.pdf
 │   │   ├── Task_2_Output.xlsx
 │   │   ├── Task 2 Charts/
+│   │   │   ├── chart_1_price_range_distribution.png
+│   │   │   ├── chart_2_avg_rating_by_price_range.png
+│   │   │   └── chart_3_rating_color_by_price_range.png
+│   │   │
 │   │   └── README.md
 │   │
 │   └── Task_3/
-│
+│   │   ├── Task_3_Analysis.ipynb
+│   │   ├── Task_3_Report.pdf
+│   │   ├── Task_3_Output.xlsx
+│   │   ├── Task 3 Charts/
+│   │   │   ├── chart_1_length_distributions.png
+│   │   │   └──chart_2_encoded_features.png
+│   │   │
+│   │   └── README.md
+│   │
 ├── Level_3/
 │   ├── Task_1/
+│   │   ├── Task_1_Analysis.ipynb
+│   │   ├── Task_1_Report.pdf
+│   │   ├── Task_1_Output.xlsx
+│   │   ├── Task 1 Charts/
+│   │   │   ├── chart_1_model_comparison.png
+│   │   │   ├── chart_2_predicted_vs_actual.png
+│   │   │   └── chart_3_feature_importance.png
+│   │   │   
+│   │   └── README.md
+│   │
 │   ├── Task_2/
+│   │   ├── Task_2_Analysis.ipynb
+│   │   ├── Task_2_Report.pdf
+│   │   ├── Task_2_Output.xlsx
+│   │   ├── Task 2 Charts/
+│   │   │   ├── chart_1_top_cuisines_by_votes.png
+│   │   │   ├── chart_2_highest_lowest_rated_cuisines.png
+│   │   │   └── chart_3_rating_distribution_common_cuisines.png
+│   │   │
+│   │   └── README.md
+│   │
 │   └── Task_3/
+│   │   ├── Task_3_Analysis.ipynb
+│   │   ├── Task_3_Report.pdf
+│   │   ├── Task_3_Output.xlsx
+│   │   ├── Task 3 Charts/
+│   │   │   ├── chart_1_rating_distribution.png
+│   │   │   ├── chart_2_avg_rating_by_city.png
+│   │   │   └── chart_3_votes_correlation.png
+│   │   │
+│   └── └── README.md
 │
-└── Final_Submission/
-    ├── Submission_Summary.pdf
-    └── requirements.txt
+├── Submission_Summary.pdf
+└── requirements.txt
 ```
 
 Each task directory contains:
